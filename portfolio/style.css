@@ -576,37 +576,6 @@ a[href="#top"]:hover {
 }
 
 /* ==========================================================================
-   Responsive (Адаптация под мобильные устройства)
-   ========================================================================== */
-@media (max-width: 900px) {
-  .projects-hero-split {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-    text-align: center;
-  }
-  .hero-stats-block {
-    justify-content: center;
-  }
-  .bento-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .card-featured {
-    grid-column: span 2;
-  }
-}
-
-@media (max-width: 650px) {
-  .hero-text-block h1 {
-    font-size: 2.4rem;
-  }
-  .bento-grid {
-    grid-template-columns: 1fr;
-  }
-  .card-featured {
-    grid-column: span 1;
-  }
-}
-/* ==========================================================================
    Homepage Evolution Style 
    ========================================================================== */
 
@@ -969,47 +938,6 @@ a[href="#top"]:hover {
 }
 
 /* ==========================================================================
-   Responsive Adaptations
-   ========================================================================== */
-@media (max-width: 950px) {
-  .index-hero-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-    gap: 2rem;
-  }
-  .hero-image-card {
-    justify-content: center;
-    order: -1;
-  }
-  .hero-cta-group {
-    justify-content: center;
-  }
-  .home-bento-layout {
-    grid-template-columns: repeat(2, 1fr);
-  }
-  .home-about-card,
-  .bento-section-divider,
-  .home-cta-full {
-    grid-column: span 2;
-  }
-}
-
-@media (max-width: 650px) {
-  .hero-info-card h1 {
-    font-size: 2.5rem;
-  }
-  .home-bento-layout {
-    grid-template-columns: 1fr;
-  }
-  .home-about-card,
-  .home-tech-card,
-  .home-project-wide,
-  .bento-section-divider,
-  .home-cta-full {
-    grid-column: span 1;
-  }
-}
-/* ==========================================================================
    About Page Layout Transformation 
    ========================================================================= */
 
@@ -1205,29 +1133,6 @@ a[href="#top"]:hover {
   line-height: 1.5;
 }
 
-/* ==========================================================================
-   Responsive Adaptations
-   ========================================================================= */
-@media (max-width: 900px) {
-  .about-bento-grid {
-    grid-template-columns: 1fr;
-  }
-  .about-skills-wide {
-    grid-column: span 1;
-  }
-  .chrono-item {
-    grid-template-columns: 1fr;
-    gap: 0.75rem;
-    padding: 1.5rem;
-  }
-  .chrono-meta {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 0.75rem;
-  }
-}
 /* ==========================================================================
    Contacts Evolution Style
    ========================================================================= */
@@ -1576,86 +1481,6 @@ a[href="#top"]:hover {
 }
 
 /* ==========================================================================
-   Responsive Adaptations
-   ========================================================================= */
-@media (max-width: 900px) {
-  .contacts-bento-layout {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 600px) {
-  .form-row-grid {
-    grid-template-columns: 1fr;
-  }
-  .custom-radio-group {
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
-  }
-}
-/* ==========================================================================
-   CSS Grid Layout Architecture
-   ========================================================================= */
-
-@media (min-width: 768px) {
-  body {
-    display: grid;
-    grid-template-columns: 100px 1fr;
-    grid-template-rows: auto 1fr auto;
-    min-height: 100vh;
-    margin: 0;
-    padding-top: 0 !important;
-  }
-
-  .site-header {
-    grid-column: 1 / 3;
-    position: relative;
-    width: 100%;
-  }
-
-  .global-icon-sidebar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100px;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 2rem 0;
-
-    border-right: 1px solid var(--border);
-  }
-
-  .sidebar-slots {
-    position: fixed;
-    top: 60%;
-    left: 50px;
-    transform: translate(-50%, -50%);
-    z-index: 999;
-    display: flex;
-    flex-direction: column;
-    gap: 1.75rem;
-  }
-
-  main {
-    grid-column: 2 / 3;
-    padding: 3rem;
-    margin: 0 auto !important;
-    max-width: 1300px;
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  footer {
-    background-color: rgba(22, 22, 22);
-    grid-column: 1 / 3;
-    position: relative;
-    z-index: 100;
-  }
-}
-
-/* ==========================================================================
    Стиль Иконок
    ========================================================================= */
 
@@ -1690,29 +1515,6 @@ a[href="#top"]:hover {
   fill: currentColor;
 }
 
-/* ==========================================================================
-   Мобильная адаптация (Сбрасываем фиксацию, чтобы не перекрывать контент)
-   ========================================================================= */
-@media (max-width: 767px) {
-  .global-icon-sidebar {
-    padding: 1.2rem;
-    background-color: #0f0f11;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    justify-content: center;
-  }
-
-  .sidebar-slots {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    gap: 1.5rem;
-    position: static;
-    transform: none;
-  }
-}
-
 .card-image-wrapper {
   width: 100%;
   height: 200px;
@@ -1731,4 +1533,380 @@ a[href="#top"]:hover {
 
 .bento-card:hover .card-image-wrapper img {
   transform: scale(1.05);
+}
+
+/* ==========================================================================
+   RESPONSIVE ARCHITECTURE (Mobile -> Tablet -> Desktop)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+    ДЕСКТОП (1024px і більше) 
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  body {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 0 !important;
+  }
+  .site-header {
+    grid-column: 1 / 3;
+    position: relative;
+    width: 100%;
+  }
+  .global-icon-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem 0;
+    border-right: 1px solid var(--border);
+  }
+  .sidebar-slots {
+    position: fixed;
+    top: 60%;
+    left: 50px;
+    transform: translate(-50%, -50%);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+  main {
+    grid-column: 2 / 3;
+    padding: 3rem;
+    margin: 0 auto !important;
+    max-width: 1300px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  footer {
+    background-color: rgba(22, 22, 22);
+    grid-column: 1 / 3;
+    position: relative;
+    z-index: 100;
+  }
+}
+
+/* --------------------------------------------------------------------------
+  ПЛАНШЕТ (768px - 1023px)
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .bento-grid,
+  .home-bento-layout {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .card-featured,
+  .bento-card,
+  .home-about-card,
+  .home-tech-card,
+  .home-cta-full,
+  .contacts-left-column,
+  .bento-section-divider {
+    grid-column: span 2;
+  }
+  .about-bento-grid,
+  .contacts-bento-layout {
+    grid-template-columns: 1fr;
+  }
+  .index-hero-grid,
+  .projects-hero-split {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-image-card {
+    justify-content: center;
+    order: -1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   МОБІЛЬНІ ПРИСТРОЇ (до 767px) 
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+  /* Шапка */
+  .header-inner {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+  body {
+    padding-top: 120px;
+  }
+
+  .global-icon-sidebar {
+    padding: 1rem;
+    margin: 20px 0;
+    background-color: #0f0f11;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: center;
+    border-right: none;
+  }
+  .sidebar-slots {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    position: static;
+    transform: none;
+  }
+  .card-featured,
+  .bento-card,
+  .home-about-card,
+  .home-tech-card,
+  .home-cta-full,
+  .contacts-left-column,
+  .bento-section-divider {
+    grid-column: span 2;
+  }
+  main {
+    padding: 2rem 1rem !important;
+  }
+
+  .hero-section,
+  .page-hero {
+    margin: 1rem auto 3rem auto;
+  }
+
+  h1,
+  .hero-text-block h1,
+  .hero-info-card h1 {
+    font-size: 2.2rem !important;
+    line-height: 1.2;
+  }
+
+  .bento-grid,
+  .home-bento-layout,
+  .about-bento-grid,
+  .contacts-bento-layout {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .hero-cta-group {
+    justify-content: center;
+  }
+  .index-hero-grid,
+  .projects-hero-split {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    text-align: center;
+  }
+  .hero-image-card {
+    justify-content: center;
+    order: -1;
+  }
+
+  /* Інше */
+  .chrono-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .form-row-grid,
+  .custom-radio-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3.5. ПРОМІЖНІ МОБІЛЬНІ (до 500px)  
+   -------------------------------------------------------------------------- */
+@media (max-width: 500px) {
+  html,
+  body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  .bento-card {
+    width: 100%;
+    grid-column: span 2;
+    box-sizing: border-box;
+    padding: 1.25rem;
+  }
+
+  .bento-card h2,
+  .bento-card h3,
+  .project-description,
+  .home-about-content p,
+  .channel-link {
+    word-break: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .card-badge-row,
+  .p-footer,
+  .hero-stats-block,
+  .project-badge-line {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  h1,
+  .hero-text-block h1,
+  .hero-info-card h1 {
+    font-size: 1.85rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. ЕКСТРА МАЛІ ЕКРАНИ (до 380px) 
+   -------------------------------------------------------------------------- */
+@media (max-width: 380px) {
+  main {
+    padding: 1.5rem 0.75rem !important;
+  }
+  .bento-card {
+    padding: 1rem;
+  }
+
+  h1,
+  .hero-text-block h1,
+  .hero-info-card h1 {
+    font-size: 1.8rem !important;
+  }
+  .nav-link,
+  .nav-current {
+    font-size: 0.8rem;
+  }
+  .stat-num {
+    font-size: 1.5rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .btn-hero-primary,
+  .btn-hero-secondary {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .skills-compliant-table,
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 0.5rem;
+  }
+
+  .sidebar-slots {
+    gap: 0.75rem;
+  }
+  .sidebar-slots .btn-cta-accent {
+    width: 40px;
+    height: 40px;
+  }
+  .sidebar-slots svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .project-tech-stack span {
+    font-size: 0.65rem;
+    padding: 0.15rem 0.35rem;
+  }
+}
+/* --------------------------------------------------------------------------
+   5. УЛЬТРА МАЛІ ЕКРАНИ (до 320px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 320px) {
+  main {
+    padding: 1rem 0.5rem !important;
+  }
+  .bento-card {
+    padding: 1rem 0.85rem;
+  }
+
+  h1,
+  .hero-text-block h1,
+  .hero-info-card h1 {
+    font-size: 1.5rem !important;
+    margin-bottom: 0.75rem;
+  }
+  h2,
+  .bento-section-divider h2 {
+    font-size: 1.25rem !important;
+  }
+  h3,
+  .card-body h3,
+  .chrono-details h3 {
+    font-size: 1.1rem !important;
+  }
+
+  p,
+  .project-description,
+  .home-about-content p {
+    font-size: 0.8rem !important;
+  }
+
+  .page-hero-tag,
+  .status-badge,
+  .p-badge {
+    font-size: 0.6rem;
+    padding: 0.15rem 0.4rem;
+  }
+
+  .project-tech-stack span,
+  .mini-techs span {
+    font-size: 0.6rem;
+    padding: 0.1rem 0.3rem;
+  }
+
+  .sidebar-slots {
+    gap: 0.4rem;
+  }
+  .sidebar-slots .btn-cta-accent {
+    width: 36px;
+    height: 36px;
+  }
+  .sidebar-slots svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .photo-frame {
+    max-width: 220px;
+  }
+
+  .hero-stats-block {
+    gap: 1rem;
+    padding: 1rem;
+    flex-direction: column;
+    align-items: center;
+  }
+  .stat-num {
+    font-size: 1.25rem;
+  }
+
+  .hero-ui-form {
+    gap: 1.25rem;
+  }
+  .radio-tile {
+    padding: 0.5rem;
+    gap: 0.4rem;
+  }
+  .tile-text,
+  .consent-text {
+    font-size: 0.75rem;
+  }
+  .btn-form-submit {
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+  }
 }
