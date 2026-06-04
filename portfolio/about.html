@@ -8,24 +8,29 @@
         content="Про мене — Буцький Гліб, front-end розробник. Інтерактивна матриця навичок та хронологія навчання." />
     <meta name="author" content="Буцький Гліб" />
     <title>Про мене — Портфоліо</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
     <div id="top"></div>
 
-    <header>
-        <div>
-            <a href="index.html" aria-label="Home">
-                <span>BH</span>
-                <span>Butskyi Hlib</span>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Home">
+                <span class="logo-mark">BH</span>
+                <span class="logo-text">Butskyi Hlib</span>
             </a>
 
-            <nav aria-label="Main navigation">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><span>About</span></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contacts.html">Contacts</a></li>
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><span class="nav-current">About</span></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="contacts.html" class="nav-link">Contacts</a></li>
                 </ul>
             </nav>
         </div>
@@ -33,23 +38,23 @@
 
     <main>
 
-        <section>
-            <p>Engineering Profile</p>
-            <h1>Про мене та філософія</h1>
-            <p>
+        <section class="page-hero">
+            <p class="page-hero-tag">Engineering Profile</p>
+            <h1 class="page-hero-title">Про мене та філософія</h1>
+            <p class="page-hero-description">
                 Огляд моєї освіти, основних технічних можливостей та мого підходу до розробки архітектур програмного
                 забезпечення.
             </p>
         </section>
 
-        <section>
+        <section class="about-bento-grid">
 
-            <article>
-                <div>
-                    <span>01 / Background</span>
+            <article class="bento-card ">
+                <div class="card-header-minimal">
+                    <span class="section-mini-title">01 / Background</span>
                     <h2>General Information</h2>
                 </div>
-                <div>
+                <div class="bio-text-wrapper">
 
                     <span>
                         Мене звати <strong>Буцький Гліб</strong>. Я працюю на стику сучасної фронтенд-розробки та
@@ -64,31 +69,31 @@
 
 
 
-                <blockquote>
+                <blockquote class="about-standalone-quote" style="margin-top: 1.5rem;">
                     “Зростання відбувається, коли ви вирішуєте проблеми, до яких ви не готові.”
                 </blockquote>
             </article>
 
-            <article>
-                <div>
-                    <span>02 / Academy</span>
+            <article class="bento-card ">
+                <div class="card-header-minimal">
+                    <span class="section-mini-title">02 / Academy</span>
                     <h2>Education</h2>
                 </div>
 
-                <div>
-                    <div>
-                        <div></div>
-                        <div>
+                <div class="edu-timeline">
+                    <div class="timeline-node">
+                        <div class="node-marker"></div>
+                        <div class="node-content">
                             <h3>Харківський авіаційний інститут</h3>
-                            <p>Бакалавр</p>
+                            <p class="node-sub">Бакалавр</p>
                         </div>
                     </div>
 
-                    <div>
-                        <div></div>
-                        <div>
+                    <div class="timeline-node">
+                        <div class="node-marker"></div>
+                        <div class="node-content">
                             <h3>Харківський радіотехнічний коледж</h3>
-                            <p>Фаховий молодший бакалавр</p>
+                            <p class="node-sub">Фаховий молодший бакалавр</p>
                         </div>
                     </div>
                 </div>
@@ -96,50 +101,51 @@
 
 
 
-            <article>
-                <div>
-                    <span>03 / Capabilities Matrix</span>
+            <article class="bento-card about-skills-wide">
+                <div class="card-header-minimal">
+                    <span class="section-mini-title">03 / Capabilities Matrix</span>
                     <h2>Technical Skills & Proficiencies</h2>
                 </div>
 
-                <table>
+                <table class="skills-compliant-table"
+                    style="width: 100%; border-collapse: collapse; margin-top: 1.5rem; text-align: left;">
                     <caption>Мої технічні навички</caption>
                     <thead>
-                        <tr>
-                            <th>Технологія</th>
-                            <th>Рівень</th>
-                            <th>Досвід</th>
+                        <tr style="border-bottom: 2px solid var(--border);">
+                            <th style="padding: 0.75rem 0;">Технологія</th>
+                            <th style="padding: 0.75rem 0;">Рівень</th>
+                            <th style="padding: 0.75rem 0;">Досвід</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
-                            <td>Next.js / React.js</td>
-                            <td><span>Advanced</span></td>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 0.75rem 0;">Next.js / React.js</td>
+                            <td><span class="s-badge advanced">Advanced</span></td>
                             <td>2+ yrs</td>
                         </tr>
-                        <tr>
-                            <td>JavaScript / TypeScript</td>
-                            <td><span>Advanced</span></td>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 0.75rem 0;">JavaScript / TypeScript</td>
+                            <td><span class="s-badge advanced">Advanced</span></td>
                             <td>2+ yrs</td>
                         </tr>
-                        <tr>
-                            <td>SQL / NoSQL</td>
-                            <td><span>Advanced</span></td>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 0.75rem 0;">SQL / NoSQL</td>
+                            <td><span class="s-badge advanced">Advanced</span></td>
                             <td>2+ yrs</td>
                         </tr>
-                        <tr>
-                            <td>ASP.NET Core</td>
-                            <td><span>Intermediate</span></td>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: 0.75rem 0;">ASP.NET Core</td>
+                            <td><span class="s-badge intermediate">Intermediate</span></td>
                             <td>1+ yrs</td>
                         </tr>
                         <tr>
-                            <td>C# / Python</td>
-                            <td><span>Intermediate</span></td>
+                            <td style="padding: 0.75rem 0;">C# / Python</td>
+                            <td><span class="s-badge intermediate">Intermediate</span></td>
                             <td>1+ yrs</td>
                         </tr>
                         <tr>
-                            <td>MSTest / Unit / E2E</td>
-                            <td><span>Intermediate</span></td>
+                            <td style="padding: 0.75rem 0;">MSTest / Unit / E2E</td>
+                            <td><span class="s-badge intermediate">Intermediate</span></td>
                             <td>1 yrs</td>
                         </tr>
                     </tbody>
@@ -148,32 +154,32 @@
 
         </section>
 
-        <section>
-            <div>
+        <section class="detailed-chronology">
+            <div class="chronology-header">
                 <h2>Detailed Production History</h2>
                 <p>A comprehensive tracking of systems I have actively built and optimized.</p>
 
             </div>
 
-            <div>
-                <div>
-                    <div>
-                        <span>6 Months</span>
-                        <span>Music Streaming</span>
+            <div class="chrono-list">
+                <div class="chrono-item">
+                    <div class="chrono-meta">
+                        <span class="chrono-duration">6 Months</span>
+                        <span class="chrono-tag web">Music Streaming</span>
                     </div>
-                    <div>
+                    <div class="chrono-details">
                         <h3>TuneWave</h3>
                         <p>TuneWave is an innovative web app that gives users the ability to explore and enjoy music
                             using Spotify API data and features (Premium required to listen to tracks).</p>
                     </div>
                 </div>
 
-                <div>
-                    <div>
-                        <span>5 Months</span>
-                        <span>Self-Management</span>
+                <div class="chrono-item">
+                    <div class="chrono-meta">
+                        <span class="chrono-duration">5 Months</span>
+                        <span class="chrono-tag cloud">Self-Management</span>
                     </div>
-                    <div>
+                    <div class="chrono-details">
                         <h3>NoteCloud</h3>
                         <p>The NoteCloud - project is a web application designed to simplify task management, providing
                             users with a platform to create, edit and delete scheduled tasks. With an intuitive, simple
@@ -182,48 +188,48 @@
                     </div>
                 </div>
 
-                <div>
-                    <div>
-                        <span>4 Months</span>
-                        <span>International Education</span>
+                <div class="chrono-item">
+                    <div class="chrono-meta">
+                        <span class="chrono-duration">4 Months</span>
+                        <span class="chrono-tag edu">International Education</span>
                     </div>
-                    <div>
+                    <div class="chrono-details">
                         <h3>TeachLink</h3>
                         <p>TeachLink is an international web platform that unites tutors and students from all over the
                             world.</p>
                     </div>
                 </div>
 
-                <div>
-                    <div>
-                        <span>2,5 Months</span>
-                        <span>Desktop Shop</span>
+                <div class="chrono-item">
+                    <div class="chrono-meta">
+                        <span class="chrono-duration">2,5 Months</span>
+                        <span class="chrono-tag native">Desktop Shop</span>
                     </div>
-                    <div>
+                    <div class="chrono-details">
                         <h3>GitarShop</h3>
                         <p>Designed an inventory reconciliation desktop application tailored for music equipment stores.
                             Programmed specialized relational procedures inside SQL clusters to automate daily
                             transactional logs.</p>
                     </div>
                 </div>
-                <div>
-                    <div>
-                        <span>1 Months</span>
-                        <span>Bot</span>
+                <div class="chrono-item">
+                    <div class="chrono-meta">
+                        <span class="chrono-duration">1 Months</span>
+                        <span class="chrono-tag cloud">Bot</span>
                     </div>
-                    <div>
+                    <div class="chrono-details">
                         <h3>Active-Members-bot</h3>
                         <p>Bot, which informs server participants about the activity of other participants in the
                             participant’s voice channels, and allows you to quickly join the active channel.
                         </p>
                     </div>
                 </div>
-                <div>
-                    <div>
-                        <span>1 Month</span>
-                        <span>Game</span>
+                <div class="chrono-item">
+                    <div class="chrono-meta">
+                        <span class="chrono-duration">1 Month</span>
+                        <span class="chrono-tag game">Game</span>
                     </div>
-                    <div>
+                    <div class="chrono-details">
                         <h3>Crazy Fox</h3>
                         <p>"Crazy Fox" is an exciting game created specifically for Global Game Jam 2024! In this
                             thrilling adventure, you'll take on the role of a fox who was once banished from its native
@@ -236,10 +242,11 @@
 
             </div>
         </section>
-        <aside aria-label="Social networks gateways">
-            <ul>
+        <aside class="global-icon-sidebar" aria-label="Social networks gateways">
+            <ul class="sidebar-slots">
                 <li>
-                    <a href="https://t.me/your_username" target="_blank" rel="noopener" aria-label="Telegram">
+                    <a href="https://t.me/your_username" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="Telegram">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.94-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" />
@@ -247,7 +254,8 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://instagram.com/your_username" target="_blank" rel="noopener" aria-label="Instagram">
+                    <a href="https://instagram.com/your_username" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="Instagram">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
@@ -255,7 +263,8 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://github.com/your_username" target="_blank" rel="noopener" aria-label="GitHub">
+                    <a href="https://github.com/your_username" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="GitHub">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
@@ -263,7 +272,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="mailto:jon.doe@gmail.com" aria-label="Email">
+                    <a href="mailto:jon.doe@gmail.com" class="btn-cta-accent" aria-label="Email">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
@@ -271,9 +280,10 @@
                     </a>
                 </li>
             </ul>
-            <ul>
+            <ul class="sidebar-slots">
                 <li>
-                    <a href="https://t.me/kalihailung" target="_blank" rel="noopener" aria-label="Telegram">
+                    <a href="https://t.me/kalihailung" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="Telegram">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.94-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" />
@@ -281,7 +291,8 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="Instagram">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
@@ -289,7 +300,8 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://github.com/Glebunya1234" target="_blank" rel="noopener" aria-label="GitHub">
+                    <a href="https://github.com/Glebunya1234" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="GitHub">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
@@ -297,7 +309,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="h.i.butskyi@student.khai.edu" aria-label="Email">
+                    <a href="h.i.butskyi@student.khai.edu" class="btn-cta-accent" aria-label="Email">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
