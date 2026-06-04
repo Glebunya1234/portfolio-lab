@@ -1,0 +1,80 @@
+:root {
+  --background: #161616;
+  --card: #1c1c1c;
+  --card-hover: #222222;
+
+  --primary: #ffc700;
+  --primary-foreground: #161616;
+
+  --border: #2d2d2d;
+  --border-hover: #444444;
+
+  --text-primary: #f4f4f5;
+  --text-muted: #a1a1aa;
+
+  --radius-lg: 14px;
+  --radius-md: 8px;
+
+  --font-main: "Inter", sans-serif;
+  --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ==========================================================================
+   Базовые сбросы и глобальные стили
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  line-height: 1.6;
+  padding-top: 70px;
+}
+
+/* ==========================================================================
+   Типографика (Сжатый трекинг в стиле ShadCN)
+   ========================================================================== */
+h1,
+h2,
+h3,
+h4 {
+  color: var(--text-primary);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+h1 strong {
+  color: var(--primary);
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+a {
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
