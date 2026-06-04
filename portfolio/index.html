@@ -7,23 +7,28 @@
     <meta name="description" content="Hlib Butskyi — Front-end Developer." />
     <meta name="author" content="Hlib Butskyi" />
     <title>Hlib Butskyi — Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
     <div id="top"></div>
 
-    <header>
-        <div>
-            <a href="index.html" aria-label="Home">
-                <span>BH</span>
-                <span>Butskyi Hlib</span>
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="index.html" class="logo" aria-label="Home">
+                <span class="logo-mark">BH</span>
+                <span class="logo-text">Butskyi Hlib</span>
             </a>
-            <nav aria-label="Main navigation">
-                <ul>
-                    <li><span>Home</span></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contacts.html">Contacts</a></li>
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li class="nav-item"><span class="nav-current">Home</span></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="contacts.html" class="nav-link">Contacts</a></li>
                 </ul>
             </nav>
         </div>
@@ -32,41 +37,42 @@
 
     <main>
 
-        <section>
-            <div>
-                <p>Available for contracts</p>
+        <section class="index-hero-grid">
+            <div class="hero-info-card">
+                <p class="page-hero-tag">Available for contracts</p>
                 <h1> Перетворюю складні ідеї в швидкі, зрозумілі та сучасні <strong>проєкти</strong></h1>
-                <p>
+                <p class="page-hero-description">
+
                     Я — фронтенд-розробник, який спеціалізується на створенні сучасних <em>вебдодатків</em> із
                     використанням
                     <em>React, Next.js та TypeScript</em>. Я зосереджуюсь на розробці швидких,
                     масштабованих та зручних
                     інтерфейсів, які забезпечують якісний користувацький досвід.
                 </p>
-                <div>
-                    <a href="projects.html">Мої проєкти</a>
-                    <a href="contacts.html">Зв'язатися</a>
+                <div class="hero-cta-group">
+                    <a href="projects.html" class="btn-hero-primary">Мої проєкти</a>
+                    <a href="contacts.html" class="btn-hero-secondary">Зв'язатися</a>
                 </div>
             </div>
 
-            <div>
-                <figure>
-                    <img src="./images/avatar.png" alt="Jon Doe" />
-                    <figcaption>
-                        <span></span> Front-end Dev
+            <div class="hero-image-card">
+                <figure class="photo-frame">
+                    <img src="./images/avatar.png" alt="Jon Doe" class="hero-profile-img" />
+                    <figcaption class="photo-overlay-badge">
+                        <span class="pulse-dot"></span> Front-end Dev
                     </figcaption>
                 </figure>
             </div>
         </section>
 
-        <section>
+        <section class="home-bento-layout">
 
-            <div>
-                <div>
-                    <span>01 / Profile Overview</span>
+            <div class="bento-card home-about-card">
+                <div class="card-header-minimal">
+                    <span class="section-mini-title">01 / Profile Overview</span>
                     <h2>About me</h2>
                 </div>
-                <div>
+                <div class="home-about-content">
                     <p>
                         У своїй роботі я активно використовую сучасні підходи до архітектури фронтенду, компонентний
                         підхід і типізацію для підвищення стабільності та підтримуваності коду. Особливу увагу приділяю
@@ -77,86 +83,91 @@
                         та швидко адаптуюся до нових вимог. Я відповідально ставлюся до своїх завдань та відкритий до
                         вирішення складних технічних проблем.
                     </p>
-                    <blockquote>
+                    <blockquote class="home-quote">
                         “Для мене код — це не декорація чи набір інструкцій, а інструмент, який перетворює складні ідеї
                         на робочі та зручні системи.”
                     </blockquote>
                 </div>
-                <a href="about.html">More About Me &rarr;</a>
+                <a href="about.html" class="card-arrow-link">More About Me &rarr;</a>
             </div>
 
-            <div>
-                <div>
-                    <span>02 / Toolkit</span>
+            <div class="bento-card home-tech-card">
+                <div class="card-header-minimal">
+                    <span class="section-mini-title">02 / Toolkit</span>
                     <h3>Core Stack</h3>
                 </div>
-                <ul>
-                    <li><span></span> Next.js / React.js </li>
-                    <li><span></span> TypeScript / JavaScript</li>
-                    <li><span></span> Nest.js</li>
-                    <li><span></span> MongoDB / MySQL / PostgreSQL</li>
-                    <li><span></span> PNPM / YARN / NPM</li>
+                <ul class="tech-pill-list">
+                    <li><span class="tech-dot react"></span> Next.js / React.js </li>
+                    <li><span class="tech-dot ts"></span> TypeScript / JavaScript</li>
+                    <li><span class="tech-dot node"></span> Nest.js</li>
+                    <li><span class="tech-dot dotnet"></span> MongoDB / MySQL / PostgreSQL</li>
+                    <li><span class="tech-dot sql"></span> PNPM / YARN / NPM</li>
                 </ul>
             </div>
 
-            <div>
+            <div class="bento-section-divider">
                 <h2>Recent Production Release</h2>
-                <a href="projects.html">Повний архів</a>
+                <a href="projects.html" class="btn-project-primary">Повний архів</a>
             </div>
 
-            <article>
-                <div>
-                    <span>Self-management</span>
-                    <span>3 months development</span>
+            <article class="bento-card ">
+                <div class="project-badge-line">
+                    <span class="p-badge status-live">Self-management</span>
+                    <span class="p-duration">3 months development</span>
                 </div>
-                <div>
+                <div class="p-body">
                     <h3>NoteCloud</h3>
                     <p>Проект NoteCloud – це вебзастосунок, розроблений для спрощення управління завданнями, який надає
                         користувачам платформу для створення, редагування та видалення запланованих завдань. Завдяки
                         інтуїтивно зрозумілому, простому інтерфейсу та функціям, NoteCloud дозволяє людям організовувати
                         свої щоденні справи.</p>
                 </div>
-                <div>
-                    <div>
+                <div class="p-footer">
+                    <div class="mini-techs">
                         <span>Next.js</span><span>TypeScript</span><span>Firebase</span><span>Motion</span>
                     </div>
-                    <a href="projects.html">&nearr;</a>
+                    <a href="projects.html" class="project-link-icon">&nearr;</a>
                 </div>
             </article>
-            <article>
-                <div>
-                    <span>Music Streaming</span>
-                    <span>5 months development</span>
+            <article class="bento-card home-about-card">
+                <div class="project-badge-line">
+                    <span class="p-badge status-green">Music Streaming</span>
+                    <span class="p-duration">5 months development</span>
                 </div>
-                <div>
+                <div class="p-body">
                     <h3>TuneWave</h3>
                     <p>TuneWave — це інноваційний вебдодаток, який надає користувачам можливість досліджувати та
                         насолоджуватися музикою за допомогою даних та функцій Spotify API (для прослуховування треків
                         потрібен преміум-підписка).</p>
                 </div>
-                <div>
-                    <div>
+                <div class="p-footer">
+                    <div class="mini-techs">
                         <span>Next.js</span><span>TypeScript</span><span>Spotify API</span><span>Web Payback
                             SDK</span><span>SWR</span><span>Supabase</span>
                     </div>
-                    <a href="projects.html">&nearr;</a>
+                    <a href="projects.html" class="project-link-icon">&nearr;</a>
                 </div>
             </article>
 
-            <section>
-                <div>
+
+
+
+
+            <section class="bento-card home-cta-full">
+                <div class="cta-inner">
                     <h2>Маєте ідею проєкту?</h2>
                     <p>Я завжди відкритий до обговорення нових технічних ролей, нестандартних архітектур та цікавих
                         завдань.</p>
-                    <a href="contacts.html">Напишіть мені</a>
+                    <a href="contacts.html" class="btn-cta-accent">Напишіть мені</a>
                 </div>
             </section>
 
         </section>
-        <aside aria-label="Social networks gateways">
-            <ul>
+        <aside class="global-icon-sidebar" aria-label="Social networks gateways">
+            <ul class="sidebar-slots">
                 <li>
-                    <a href="https://t.me/kalihailung" target="_blank" rel="noopener" aria-label="Telegram">
+                    <a href="https://t.me/kalihailung" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="Telegram">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 0 0-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.94-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z" />
@@ -164,7 +175,8 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="Instagram">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
@@ -172,7 +184,8 @@
                     </a>
                 </li>
                 <li>
-                    <a href="https://github.com/Glebunya1234" target="_blank" rel="noopener" aria-label="GitHub">
+                    <a href="https://github.com/Glebunya1234" target="_blank" rel="noopener" class="btn-cta-accent"
+                        aria-label="GitHub">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
@@ -180,7 +193,7 @@
                     </a>
                 </li>
                 <li>
-                    <a href="h.i.butskyi@student.khai.edu" aria-label="Email">
+                    <a href="h.i.butskyi@student.khai.edu" class="btn-cta-accent" aria-label="Email">
                         <svg viewBox="0 0 24 24">
                             <path
                                 d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
@@ -204,6 +217,7 @@
     </footer>
 
     <a href="#top">↑</a>
+
 
 </body>
 
